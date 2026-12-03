@@ -1,6 +1,6 @@
 cask "media-center" do
-  version "0.2.0"
-  sha256 "4b2ba18f4f47680efb41a13ea1403cde66e457340cbfcd1fc0fb11a7e545b026"
+  version "0.3.0"
+  sha256 "4c17cefc3db4a10437e866f2c29afd7e39664b66baa0a50471104cd5889a6acf"
 
   url "https://github.com/alexjmiller5/media-center/releases/download/v#{version}/MediaCenter-v#{version}.zip"
   name "Media Center"
