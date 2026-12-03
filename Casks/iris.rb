@@ -1,6 +1,6 @@
 cask "iris" do
-  version "1.6.0"
-  sha256 "64ab73376fa199b4181f6be616fbc2fb5bb3d21c8aaf3e90f2e8e5bb7ad99881"
+  version "1.6.1"
+  sha256 "89f6c59396bed53e5282335f548059c5f7f1e3ef3e4f45fe4c7a3f9c072b1866"
 
   url "https://github.com/alexjmiller5/iris/releases/download/v#{version}/Iris-v#{version}.zip"
   name "Iris"
