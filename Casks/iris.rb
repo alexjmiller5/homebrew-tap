@@ -7,6 +7,8 @@ cask "iris" do
   desc "Local-first browser for catalogued databases"
   homepage "https://github.com/alexjmiller5/iris"
 
+  disable! date: "2026-12-07", because: :discontinued
+
   depends_on macos: :sonoma
   app "Iris.app"
 end
