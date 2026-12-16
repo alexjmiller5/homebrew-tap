@@ -1,6 +1,6 @@
 cask "cochlea" do
-  version "0.8.0"
-  sha256 "8ef5623c3773af6d34e06c25a9e3da45fb5c69a21d3319b1ef0f81a3070f95d1"
+  version "0.9.0"
+  sha256 "1ce5690874238acc5075edc4ea1d5f7a3e35c8aa4a7c69353db06b664b75330b"
 
   url "https://github.com/alexjmiller5/cochlea/releases/download/v#{version}/Cochlea-v#{version}.zip"
   name "Cochlea"
